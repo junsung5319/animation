@@ -1,0 +1,2 @@
+# animation
+bullet,item
